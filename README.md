@@ -17,7 +17,9 @@
 
 <br/>
 <p align="center">
-[![GitHub](https://img.shields.io/badge/GitHub-Harshad--Lohakare-7c3aed?style=flat-square&logo=github&logoColor=white)](https://github.com/HarshadL2004)
+  <a href="https://github.com/HarshadL2004">
+    <img src="https://img.shields.io/badge/GitHub-Harshad--Lohakare-7c3aed?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+  </a>
 </p>
 ---
 
