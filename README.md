@@ -104,8 +104,8 @@ const harshad: Developer = {
 | 🏷️ Project | 📝 Description | 🔧 Stack |
 | :--- | :--- | :--- |
 | [📄 ATSPro](https://github.com/HarshadL2004/ATSPro) | AI-powered resume analysis and applicant tracking system. | React, Node.js, MongoDB, FastAPI |
-| [📚 NexaDocs](https://github.com/HarshadL2004/NexaDocs) | Modern document management and collaboration platform. | To be updated |
-| [🏥 Velora-HMS](https://github.com/HarshadL2004/Velora-HMS) | Hospital management system for managing healthcare operations. | To be updated |
+| [📚 NexaDocs](https://github.com/HarshadL2004/NexaDocs) | Modern document management and collaboration platform. | Python, FastAPI, PostgreSQL, React |
+| [🏥 Velora-HMS](https://github.com/HarshadL2004/Velora-HMS) | Hospital management system for managing healthcare operations. | Python, Django, DRF, PostgreSQL, React |
 | [🏦 VeloVault-Bank](https://github.com/HarshadL2004/VeloVault-Bank) | Full-stack digital banking application with secure authentication and REST APIs. | Python, Django, DRF, PostgreSQL, React, Docker |
 | [🧪 ShopTest-QA-Automation-Framework](https://github.com/HarshadL2004/ShopTest-QA-Automation-Framework) | Python QA automation framework for end-to-end UI and REST API testing. | Python, Pytest, Selenium, Requests, Allure |
 | [🎬 ShowTime](https://github.com/HarshadL2004/ShowTime) | Movie browsing and ticket booking platform with authentication and admin functionality. | React, Node.js, Express, MongoDB |
