@@ -39,9 +39,9 @@ const harshad: Developer = {
 
   stack: {
     frontend  : ["React", "JavaScript", "HTML5", "CSS3", "Tailwind CSS"],
-    backend   : ["Python", "Django", "Node.js", "Express", "REST APIs"],
+    backend   : ["Python", "Django", "FastAPI","Node.js", "Express", "REST APIs"],
     testing   : ["Pytest", "Selenium", "Requests", "Allure"],
-    languages : ["Python", "Java", "JavaScript", "C++"],
+    languages : ["Python", "Java", "JavaScript", "C++","C"],
     databases : ["PostgreSQL", "MongoDB", "MySQL", "SQLite"],
     tools     : ["Git", "GitHub", "Docker", "VS Code", "Postman"],
   },
@@ -71,6 +71,7 @@ const harshad: Developer = {
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)]()
 
 ### 🧪 Testing & Automation
 
@@ -85,6 +86,7 @@ const harshad: Developer = {
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+[![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)]()
 
 ### 🗄️ Databases
 
