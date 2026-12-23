@@ -1,20 +1,21 @@
-&#x20;\<div align="center">
+<!-- Header Banner -->
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:0d0221,60:1a0533,100:2d1b69&height=220&section=header&text=Harshad%20Lohakare&fontSize=65&fontColor=c084fc&fontAlignY=38&desc=Python%20Developer%20%7C%20Full%20Stack%20Developer&descSize=18&descAlignY=60&descColor=e2d9f3&animation=fadeIn"
+    width="100%"
+    alt="Harshad Lohakare Header"
+  />
+</p>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:0d0221,60:1a0533,100:2d1b69&height=220&section=header&text=Harshad-Lohakare&fontSize=75&fontColor=c084fc&fontAlignY=38&desc=Harshad%20Lohakare&descSize=24&descAlignY=62&descColor=e2d9f3&animation=fadeIn&stroke=7c3aed&strokeWidth=2](https://capsule-render.vercel.app/api?type=waving\&color=0:000000,30:0d0221,60:1a0533,100:2d1b69\&height=220\&section=header\&text=Harshad-Lohakare\&fontSize=75\&fontColor=c084fc\&fontAlignY=38\&desc=Harshad%20Lohakare\&descSize=24\&descAlignY=62\&descColor=e2d9f3\&animation=fadeIn\&stroke=7c3aed\&strokeWidth=2)" width="100%"/>
+<!-- Typing Animation -->
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=650&height=55&lines=Python+Developer+%F0%9F%90%8D;QA+Automation+Enthusiast+%F0%9F%A7%AA;Full+Stack+Developer+%F0%9F%9A%80;Always+Learning+and+Building+%F0%9F%9A%80"
+    alt="Typing SVG"
+  />
+</p>
 
-\<br/>
-
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&multiline=true&width=600&height=80&lines=Python+Developer+%F0%9F%90%8D;Automation+Testing+Enthusiast+%F0%9F%A7%AA;Full+Stack+Developer+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=22\&duration=3000\&pause=1000\&color=C084FC\&center=true\&vCenter=true\&multiline=true\&width=600\&height=80\&lines=Python+Developer+%F0%9F%90%8D;Automation+Testing+Enthusiast+%F0%9F%A7%AA;Full+Stack+Developer+%F0%9F%9A%80)" alt="Typing SVG" />
-
-\<br/>
-
-
-
-
-
-\</div>
-
-\<br/>
+<br/>
 
 ---
 
