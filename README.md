@@ -121,4 +121,11 @@ const harshad: Developer = {
 
 \</div>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2d1b69,60:1a0533,100:000000&height=140&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2d1b69,60:1a0533,100:000000\&height=140\&section=footer)" width="100%"/>
+<!-- Footer Banner -->
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:2d1b69,60:1a0533,100:000000&height=120&section=footer"
+    width="100%"
+    alt="Footer Banner"
+  />
+</p>
