@@ -116,6 +116,10 @@ const harshad: Developer = {
 ## 🌐 Let's Connect
 
 <p align="center">
+  <a href="https://github.com/HarshadL2004">
+    <img src="https://img.shields.io/badge/GitHub-Harshad--Lohakare-7c3aed?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  
   <em>Less planning, more building. Less perfection, more progress.</em>
 </p>
 
