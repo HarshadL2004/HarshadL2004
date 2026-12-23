@@ -112,10 +112,7 @@ const harshad: Developer = {
 ## 🌐 Let's Connect
 
 <p align="center">
-
-
-*Less planning, more building. Less perfection, more progress.*
-
+  <em>Less planning, more building. Less perfection, more progress.</em>
 </p>
 
 <!-- Footer Banner -->
