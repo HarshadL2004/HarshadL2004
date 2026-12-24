@@ -21,6 +21,11 @@
     <img src="https://img.shields.io/badge/GitHub-Harshad--Lohakare-7c3aed?style=flat-square&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
+<p align="center">
+  <a href="https://hldev.onrender.com/">
+    <img src="https://img.shields.io/badge/Portfolio-7c3aed?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio">
+  </a>
+</p>
 
 
 ## 🧬 Who Am I
